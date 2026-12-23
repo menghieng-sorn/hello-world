@@ -241,7 +241,7 @@
 
     <!-- Hero -->
     <header class="hero" id="home">
-        <h1>Hello, I'm <span>Your Name</span></h1>
+        <h1>Hello, I'm <span>Menghieng Sorn</span></h1>
 
         <p>
             I'm a Web Developer who creates modern, responsive,
