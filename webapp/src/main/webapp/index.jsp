@@ -244,7 +244,7 @@
         <h1>Hello, I'm <span>Menghieng Sorn</span></h1>
 
         <p>
-            I'm a Web Developer who creates modern, responsive,
+            I'm a Devops who creates modern, responsive,
             and user-friendly websites.
         </p>
 
