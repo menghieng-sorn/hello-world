@@ -257,7 +257,7 @@
             <h2 class="section-title">About Me</h2>
 
             <p>
-                I'm a passionate web developer who enjoys building
+                I'm a passionate devops who enjoys building
                 websites and web applications. I love learning new
                 technologies, solving problems, and turning ideas
                 into real digital experiences.
